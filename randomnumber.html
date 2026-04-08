@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <tile>random number app</tile>
+        <style>
+
+            body{
+                text-align :centre;
+                font-family:Arial;
+                margin-top: 50px;
+
+
+            }
+
+            #number{
+                font-size:50px;
+                margin: 20px;
+
+            }
+
+            button{
+                padding: 10px 20px;
+                font-size:18 px;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <h1>Random Number Generataor</h1>
+        <div id="number"0></div>
+        <button onclick="handleclick()">Click Me</button>
+
+        <script>
+            let interval:
+            let clickCount= 0;
+
+            function startchanging(){
+                interval=setInterval(()=>{
+                document.getElementById("number").innerText= Math.floor(Math.random()*100);},500);
+            }
+
+            function stopchangign(){
+                clearInterval(interval);
+            }
+
+            function handleclick(){
+                clickcount++;
+
+
+                if ClickCount % 2 !==0{
+                    stopchanging(); //oddclick-> stop
+                }else{
+                    startchanging(); // evenclick-> start
+                }
+            }
+
+            //start automatically when page loads
+            startChanging();
+
+
+        </script>
+    </body>
+</html>
